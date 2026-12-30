@@ -1,0 +1,21 @@
+# Exclude local dependencies so Docker doesn't copy host-OS native modules
+# or bloat the build context sent to the Docker daemon.
+node_modules
+
+# Exclude npm logs and debug artifacts.
+npm-debug.log*
+
+# Exclude version control history and local config.
+.git
+.gitignore
+
+# Never bake local environment secrets into a container image.
+.env
+.env.*
+
+# Exclude macOS Finder metadata.
+.DS_Store
+
+# Exclude Docker packaging files themselves from the final copy context.
+Dockerfile
+.dockerignore
